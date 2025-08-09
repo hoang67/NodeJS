@@ -1,0 +1,19 @@
+{
+  "name": "js-interview-questions-practice-test-mcq-quiz-20250616t141423z-1-001",
+  "version": "1.0.0",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "archiver": "^7.0.1",
+    "express": "^5.1.0",
+    "mhtml": "^0.1.2",
+    "mhtml2html": "^3.0.0"
+  },
+  "description": ""
+}
